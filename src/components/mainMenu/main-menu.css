@@ -1,0 +1,44 @@
+.main-menu-block {
+    background: #fff;
+    border-bottom: 0.5px solid rgba(0, 0, 0, 0.08);
+    padding: 1rem 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.main-menu-block ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.main-menu-block li {
+    margin: 0;
+}
+
+.main-menu-block a {
+    display: inline-flex;
+    align-items: center;
+
+    padding: 8px 14px;
+
+    border-radius: 8px;
+
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+
+    color: #4B5563;
+
+    transition: all 0.15s ease;
+}
+
+.main-menu-block a:hover {
+    background: #EEEDFE;
+    color: #3C3489;
+}

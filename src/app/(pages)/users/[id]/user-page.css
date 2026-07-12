@@ -1,0 +1,149 @@
+.user-page {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.user-page h1 {
+    margin: 0;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #1a1a1a;
+}
+
+.user-main-info,
+.user-company-info,
+.user-address-info,
+.user-additional-info {
+    background: #fff;
+    border: 0.5px solid rgba(0, 0, 0, 0.1);
+    border-radius: 16px;
+    padding: 1.5rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    transition: border-color 0.15s ease;
+}
+
+.user-main-info:hover,
+.user-company-info:hover,
+.user-address-info:hover,
+.user-additional-info:hover {
+    border-color: rgba(0, 0, 0, 0.2);
+}
+
+.user-company-info,
+.user-address-info {
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.user-company-info h2,
+.user-address-info h2,
+.address-geo-block h3 {
+    margin: 0;
+    color: #1a1a1a;
+}
+
+.user-id,
+.user-name,
+.user-username,
+.user-email,
+.user-company,
+.user-catch-phrase,
+.user-bs,
+.user-city,
+.user-street,
+.user-suite,
+.user-zipcode,
+.user-phone,
+.user-website,
+.geo-lat,
+.geo-lng {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.user-id {
+    background: #EEEDFE;
+    color: #3C3489;
+}
+
+.user-name {
+    background: #E1F5EE;
+    color: #0F6E56;
+}
+
+.user-username {
+    background: #FFF4E5;
+    color: #B76E00;
+}
+
+.user-email {
+    background: #F2F4F7;
+    color: #4B5563;
+}
+
+.user-company {
+    background: #EEEDFE;
+    color: #3C3489;
+}
+
+.user-catch-phrase {
+    background: #E1F5EE;
+    color: #0F6E56;
+}
+
+.user-bs {
+    background: #FFF4E5;
+    color: #B76E00;
+}
+
+.user-city,
+.user-street,
+.user-suite,
+.user-zipcode {
+    background: #F2F4F7;
+    color: #4B5563;
+}
+
+.address-geo-block {
+    margin-top: 0.5rem;
+    padding-top: 1rem;
+    border-top: 0.5px solid rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    width: 100%;
+}
+
+.address-geo-block h3 {
+    width: 100%;
+}
+
+.geo-lat {
+    background: #EEEDFE;
+    color: #3C3489;
+}
+
+.geo-lng {
+    background: #E1F5EE;
+    color: #0F6E56;
+}
+
+.user-phone {
+    background: #FFF4E5;
+    color: #B76E00;
+}
+
+.user-website {
+    background: #F2F4F7;
+    color: #4B5563;
+}

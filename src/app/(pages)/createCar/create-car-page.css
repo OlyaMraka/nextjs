@@ -1,0 +1,24 @@
+.create-car-page {
+    min-height: 100vh;
+    padding: 3rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #f4f8f2;
+}
+
+.create-car-page h1 {
+    margin: 0 0 2rem;
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-align: center;
+    color: #486148;
+    letter-spacing: -0.02em;
+}
+
+.page-description {
+    margin: 0 0 2rem;
+    color: #7a9274;
+    font-size: 1rem;
+    text-align: center;
+}

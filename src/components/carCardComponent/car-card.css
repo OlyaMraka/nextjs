@@ -1,0 +1,57 @@
+.car-card-block {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+
+    padding: 1.5rem;
+
+    background: #f9fdf8;
+    border: 1px solid #dcefd8;
+    border-radius: 18px;
+
+    box-shadow: 0 6px 18px rgba(139, 170, 132, 0.08);
+
+    transition: all 0.2s ease;
+}
+
+.car-card-block:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(139, 170, 132, 0.12);
+}
+
+.car-id,
+.car-brand,
+.car-price,
+.car-year {
+    display: inline-flex;
+    align-items: center;
+    width: fit-content;
+
+    padding: 6px 12px;
+
+    border-radius: 999px;
+
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.car-id {
+    background: #edf7ea;
+    color: #5c7a57;
+}
+
+.car-brand {
+    background: #dff2d9;
+    color: #3f5e39;
+    font-weight: 600;
+}
+
+.car-price {
+    background: #eef8e9;
+    color: #5a7a4f;
+}
+
+.car-year {
+    background: #e7f4e2;
+    color: #486148;
+}

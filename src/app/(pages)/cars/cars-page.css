@@ -1,0 +1,25 @@
+.cars-page {
+    min-height: 100vh;
+    padding: 3rem 2rem;
+    background: #f4f8f2;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.cars-page h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #486148;
+    text-align: center;
+}
+
+.car-container {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.5rem;
+}

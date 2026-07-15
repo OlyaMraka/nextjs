@@ -1,0 +1,76 @@
+.create-car-form {
+    max-width: 900px;
+    width: 500px;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    background: #f9fdf8;
+    border: 1px solid #dcefd8;
+    border-radius: 20px;
+    box-shadow: 0 8px 24px rgba(139, 170, 132, 0.08);
+}
+
+.create-car-form label {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    font-size: 14px;
+    font-weight: 500;
+    color: #486148;
+}
+
+.create-car-form input {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #cfe4ca;
+    border-radius: 12px;
+    background: #ffffff;
+    font-size: 15px;
+    color: #2f3e2f;
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+.create-car-form input::placeholder {
+    color: #9bb39b;
+}
+
+.create-car-form input:focus {
+    border-color: #9dcf91;
+    box-shadow: 0 0 0 4px rgba(157, 207, 145, 0.15);
+}
+
+.create-car-form button {
+    margin-top: 0.5rem;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    background: #b8ddb1;
+    color: #2f4a2f;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.create-car-form button:hover {
+    background: #a8d39f;
+}
+
+.create-car-form button:active {
+    transform: translateY(1px);
+}
+
+.create-car-form button:disabled {
+    background: #d8e5d4;
+    color: #8aa084;
+    cursor: not-allowed;
+    box-shadow: none;
+    opacity: 0.8;
+}
+
+.create-car-form button:disabled:hover {
+    background: #d8e5d4;
+    transform: none;
+}

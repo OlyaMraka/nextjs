@@ -1,14 +1,32 @@
-import {z} from "zod";
+import Joi from "joi";
 
-export const carSchema = z.object({
-    brand: z.string().min(1, "The minimum brand length must be 1 character.")
-        .max(20, "The maximum brand length must be 20 characters."),
+export const CarValidator = Joi.object({
+    brand: Joi.string()
+        .pattern(/^[a-zA-Zа-яА-яёЁіІїЇєЄҐґ]{1,20}$/)
+        .min(1)
+        .max(20)
+        .required()
+        .messages({
+            "string.pattern.base": "The brand must contain only Ukrainian" +
+                " or English alphabet letters and be between 1 and 20 characters long",
+            "string.empty" : "Brand required!",
+            "string.min" : "The minimum brand length must be 1 character.",
+            "string.max" : "The maximum brand length must be 20 characters."
+        }),
 
-    price: z.number().min(0, "The price of the car must not be negative.")
-        .max(1000000, "Maximum car price: 1,000,000."),
+    price: Joi.number()
+        .min(0)
+        .max(1000000)
+        .messages({
+            "number.max" : "Maximum car price: 1,000,000.",
+            "number.min" : "The price of the car must not be negative."
+        }),
 
-    year: z.number().min(1990, "The year of the car must not be less than 1990.")
-        .max(2026, "The year of the car must not be greater than 2026.")
+    year: Joi.number()
+        .min(1990)
+        .max(2026)
+        .messages({
+            "number.min" : "The year of the car must not be less than 1990.",
+            "number.max" : "The year of the car must not be greater than 2026."
+        })
 });
-
-export type CarSchema = z.infer<typeof carSchema>;

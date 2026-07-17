@@ -14,7 +14,7 @@
     "react-dom": "19.2.4",
     "react-hook-form": "^7.81.0",
     "@hookform/resolvers": "^5.4.0",
-    "zod": "^4.4.3"
+    "joi": "^18.2.3"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",

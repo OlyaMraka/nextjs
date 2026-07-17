@@ -2,7 +2,6 @@
 
 import {Car} from "@/src/models/Car";
 import {redirect} from "next/navigation";
-import {carSchema} from "@/src/lib/schema";
 
 export const createCar = async (formData: FormData) => {
     const data = {
@@ -10,13 +9,6 @@ export const createCar = async (formData: FormData) => {
         price: formData.get("price"),
         year: formData.get("year"),
     };
-
-    const result = carSchema.safeParse(data);
-
-    if(!result.success) {
-        console.log("Invalid input");
-        return;
-    }
 
     await fetch("http://bigbird.space/carsAPI/v1/cars", {
         method: "POST",

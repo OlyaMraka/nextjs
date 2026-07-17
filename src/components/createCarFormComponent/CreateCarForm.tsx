@@ -3,14 +3,15 @@
 import {FC} from "react";
 import "./create-car-form.css";
 import {useForm} from "react-hook-form";
-import {carSchema, CarSchema} from "@/src/lib/schema";
-import {zodResolver} from "@hookform/resolvers/zod";
+import {CarValidator} from "@/src/lib/schema";
 import {createCar} from "@/src/app/actions/carActions";
+import {joiResolver} from "@hookform/resolvers/joi";
+import {MyFormProps} from "@/src/models/Car";
 
 const CarForm: FC = () => {
-    const { register, formState: {errors, isValid} } = useForm<CarSchema>({
+    const { register, formState: {errors, isValid} } = useForm<MyFormProps>({
         mode: "onChange",
-        resolver: zodResolver(carSchema)
+        resolver: joiResolver(CarValidator)
     });
 
     return (

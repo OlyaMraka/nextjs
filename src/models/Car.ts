@@ -8,3 +8,9 @@ export type Car = {
 export type CarCardProps = {
     car: Car;
 }
+
+export type MyFormProps = {
+    brand: string;
+    price: number;
+    year: number;
+}

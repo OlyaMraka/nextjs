@@ -11,4 +11,4 @@ export const carSchema = z.object({
         .max(2026, "The year of the car must not be greater than 2026.")
 });
 
-export type CarSchema = z.infer<typeof carSchema>;
+export type CarSchema = z.input<typeof carSchema>;

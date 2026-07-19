@@ -24,13 +24,13 @@ const CarForm: FC = () => {
 
                 <label>
                     Price:
-                    <input {...register("price", { valueAsNumber: true })} type="number" name="price" placeholder="Price"/>
+                    <input {...register("price")} type="number" name="price" placeholder="Price"/>
                     {errors.price && (<span className="error">{errors.price.message}</span>)}
                 </label>
 
                 <label>
                     Year:
-                    <input {...register("year", { valueAsNumber: true })} type="number" name="year" placeholder="Year"/>
+                    <input {...register("year")} type="number" name="year" placeholder="Year"/>
                     {errors.year && (<span className="error">{errors.year.message}</span>)}
                 </label>
 

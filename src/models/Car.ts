@@ -1,6 +1,6 @@
 export type Car = {
     id: number;
-    brand: number;
+    brand: string;
     price: number;
     year: number;
 }
